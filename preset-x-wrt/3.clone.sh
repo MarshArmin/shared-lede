@@ -2,8 +2,10 @@
 # WR30U X-Wrt 定制：拉 X-Wrt 源码 + Nikki feed + Argon 主题
 # 放到 fork 仓库 preset-x-wrt/3.clone.sh
 
-git clone https://github.com/x-wrt/x-wrt.git _firmware_code
-mv ./_firmware_code/* ./
+CODE_DIR=_firmware_code
+SWITCH_LATEST_TAG=false
+git clone https://github.com/x-wrt/x-wrt.git $CODE_DIR
+mv ./$CODE_DIR/* ./
 
 # Nikki 官方编译集成方式：加 feed（包：nikki / luci-app-nikki / mihomo-meta）
 echo "src-git nikki https://github.com/nikkinikki-org/OpenWrt-nikki.git;main" >> feeds.conf.default
