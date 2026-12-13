@@ -2,7 +2,7 @@
 # WR30U X-Wrt 定制初始化：dnsmasq-full + Argon 默认主题
 # 放到 fork 仓库 preset-x-wrt/3.modify.sh
 
-sed -i 's/dnsmasq/dnsmasq-full/g' include/target.mk
+sed -i 's/dnsmasq-full/dnsmasq/g; s/dnsmasq/dnsmasq-full/g' include/target.mk
 
 mkdir -p files/etc/uci-defaults
 cp $(dirname $0)/uci-scripts/* files/etc/uci-defaults/
