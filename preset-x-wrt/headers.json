@@ -4,7 +4,7 @@
   "tenda-ac9": ["1", "bcm53xx", "generic", "tenda_ac9"],
   "h3c-magic-nx30-pro": ["2", "mediatek", "filogic", "h3c_magic-nx30-pro"],
   "qihoo-360t7": ["2", "mediatek", "filogic", "qihoo_360t7"],
-  "xiaomi-wr30u-112m-nmbm": ["2", "mediatek", "filogic", "xiaomi_mi-router-wr30u-112m-nmbm"],
+  "xiaomi-wr30u-112m-nmbm": ["3", "mediatek", "filogic", "xiaomi_mi-router-wr30u-112m-nmbm"],
   "xiaomi-wr30u-stock": ["2", "mediatek", "filogic", "xiaomi_mi-router-wr30u-stock"],
   "xiaomi-wr30u-ubootmod": ["2", "mediatek", "filogic", "xiaomi_mi-router-wr30u-ubootmod"],
   "xiaomi-ax6000-stock": ["2", "mediatek", "filogic", "xiaomi_redmi-router-ax6000-stock"],
