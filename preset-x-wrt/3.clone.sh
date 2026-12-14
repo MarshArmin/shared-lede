@@ -6,6 +6,8 @@ CODE_DIR=_firmware_code
 SWITCH_LATEST_TAG=false
 git clone https://github.com/x-wrt/x-wrt.git $CODE_DIR
 mv ./$CODE_DIR/* ./
+mv ./$CODE_DIR/.git ./
+rmdir ./$CODE_DIR
 
 # Nikki 官方编译集成方式：加 feed（包：nikki / luci-app-nikki / mihomo-meta）
 echo "src-git nikki https://github.com/nikkinikki-org/OpenWrt-nikki.git;main" >> feeds.conf.default
