@@ -15,3 +15,9 @@ uci commit luci
 exit 0
 EOF
 chmod +x files/etc/uci-defaults/99-argon-default
+
+# X-Wrt 已用 apk 包管理，bin/packages 里只有 .apk 没有 .ipk；
+# workflow 的 Pick up files 写死 cp $(find bin/packages -name '*.ipk')，
+# 无匹配时 cp 缺参数直接失败（固件本身已收集）。预置占位文件让该步通过。
+mkdir -p bin/packages
+echo "X-Wrt uses apk packages; firmware files are in the release root." > bin/packages/apk-placeholder.ipk
